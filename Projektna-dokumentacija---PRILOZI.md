@@ -1,7 +1,7 @@
 # **FiremanPro mobilna aplikacija**
 
 
-_Ovdje se nalaze prilozi iz projektne dokumentacije u obliku slika (za lakše snalaženje po dijagramima)._
+_Ovdje se nalaze prilozi iz tehničke dokumentacije u obliku slika (za lakše snalaženje po dijagramima)._
 
 
 ## ERA model baze
