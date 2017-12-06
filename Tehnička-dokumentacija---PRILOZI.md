@@ -7,11 +7,12 @@ _Ovdje se nalaze prilozi iz tehničke dokumentacije u obliku slika (za lakše sn
 ## ERA model baze
 
 ## Dijagram slučajeva korištenja
+![use_case_diagram](https://i.imgur.com/BIRMqjW.jpg)
 
 ### Dijagrami klasa po funkcionalnostima
 
 1. funkcionalnost: Pretraživanje kuća
-
+![class_diagram_pretrazivanje_kuca](https://i.imgur.com/5IhrNH3.jpg)
 
 2. funkcionalnost: Prikaz plana kuće(tlocrt)
 
