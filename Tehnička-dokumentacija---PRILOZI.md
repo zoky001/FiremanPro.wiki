@@ -5,15 +5,18 @@ _Ovdje se nalaze prilozi iz tehničke dokumentacije u obliku slika (za lakše sn
 
 
 ## ERA model baze
-![ERA](https://i.imgur.com/s1M7xnc.png)
 
-## Dijagram klasa
-![class_diagram](https://i.imgur.com/yOlA6Zm.jpg)
+## Dijagram slučajeva korištenja
 
-### Dijagrami po funkcionalnostima
+### Dijagrami klasa po funkcionalnostima
 
 1. funkcionalnost: Pretraživanje kuća
-![1_func_Class](https://i.imgur.com/yOlA6Zm.jpg)
+
 
 2. funkcionalnost: Prikaz plana kuće(tlocrt)
-![2_func_Class](https://i.imgur.com/uMjP3Ib.jpg)
+
+
+3. 
+
+
+4.
