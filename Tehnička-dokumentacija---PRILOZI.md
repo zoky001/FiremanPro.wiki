@@ -5,6 +5,7 @@ _Ovdje se nalaze prilozi iz tehničke dokumentacije u obliku slika (za lakše sn
 
 
 ## ERA model baze
+![era_model](https://i.imgur.com/xNv1Zlk.png)
 
 ## Dijagram slučajeva korištenja
 ![use_case_diagram](https://i.imgur.com/BIRMqjW.jpg)
@@ -17,7 +18,7 @@ _Ovdje se nalaze prilozi iz tehničke dokumentacije u obliku slika (za lakše sn
 2. funkcionalnost: Prikaz plana kuće(tlocrt)
 ![class_diagram_prikaz_plana_kuce](https://i.imgur.com/nhtapP5.jpg)
 
-3. 
+3. Prikaz lokacije na Google karti
 
 
-4.
+4. Vođenje do lokacije (GPS)
