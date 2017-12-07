@@ -13,12 +13,13 @@ _Ovdje se nalaze prilozi iz tehničke dokumentacije u obliku slika (za lakše sn
 ### Dijagrami klasa po funkcionalnostima
 
 1. funkcionalnost: Pretraživanje kuća
-![class_diagram_pretrazivanje_kuca](https://i.imgur.com/5IhrNH3.jpg)
+![class_diagram_pretrazivanje_kuca](https://i.imgur.com/fly3d3w.jpg)
 
 2. funkcionalnost: Prikaz plana kuće(tlocrt)
-![class_diagram_prikaz_plana_kuce](https://i.imgur.com/nhtapP5.jpg)
+![class_diagram_prikaz_plana_kuce](https://i.imgur.com/et7nboE.jpg)
 
 3. Prikaz lokacije na Google karti
-
+![class_diagram_prikaz_lokacija_na_karti](https://i.imgur.com/QmUMxiT.jpg)
 
 4. Vođenje do lokacije (GPS)
+![class_diagram_vodenje_do_lokacije](https://i.imgur.com/HZccTkB.jpg)
