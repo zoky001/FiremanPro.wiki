@@ -7,13 +7,17 @@ _Ovdje se nalaze prilozi iz tehničke dokumentacije u obliku slika (za lakše sn
 ## ERA model baze
 ![ERA_model_baze](https://i.imgur.com/oPG4fBB.png)
 
-## Dijagram slučajeva korištenja
-![use_case_diagram](https://i.imgur.com/BIRMqjW.jpg)
-
 ## MVC arhitektura
 
 Prikaz MVC arhitekture na primjeru klasa iz projekta:
 ![mvc_arhitektura](https://i.imgur.com/u8KomM8.jpg)
+
+## Rad s bazom
+
+![rad_s_bazom](https://i.imgur.com/kE8vwh3.jpg)
+
+## Dijagram slučajeva korištenja
+![use_case_diagram](https://i.imgur.com/BIRMqjW.jpg)
 
 ### Dijagrami klasa po funkcionalnostima
 
