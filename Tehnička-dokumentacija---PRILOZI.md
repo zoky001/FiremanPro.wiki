@@ -32,3 +32,12 @@ Prikaz MVC arhitekture na primjeru klasa iz projekta:
 
 4. Vođenje do lokacije (GPS)
 ![class_diagram_vodenje_do_lokacije](https://i.imgur.com/HZccTkB.jpg)
+
+5. Prikaz lokacije najbložih hodranata
+![hydrants](https://i.imgur.com/gdChuOs.jpg)
+
+6. Kreiranje zapisnika intervencije
+![krieanje_zapisnika](https://i.imgur.com/Y2RyDVk.jpg)
+
+7. Prikaz spremljenih zapisnika i slanje na mail
+![spremljeni_zapisnici_mail](https://i.imgur.com/NUjOhRK.jpg)
