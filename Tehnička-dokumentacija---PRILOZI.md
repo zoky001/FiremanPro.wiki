@@ -17,7 +17,7 @@ Prikaz MVC arhitekture na primjeru klasa iz projekta:
 ![rad_s_bazom](https://i.imgur.com/kE8vwh3.jpg)
 
 ## Dijagram slučajeva korištenja
-![use_case_diagram](https://i.imgur.com/BIRMqjW.jpg)
+![use_case](https://i.imgur.com/wId7x4n.jpg)
 
 ### Dijagrami klasa po funkcionalnostima
 
